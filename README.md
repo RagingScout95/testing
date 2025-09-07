@@ -19,7 +19,7 @@ Angular 19 Frontend → Java 8 Backend → Python FastAPI → Ollama LLM → Pos
 - **High Performance**: Optimized for 16GB RAM with sub-second response times
 - **Enterprise Ready**: Designed for Windows Server with Tomcat deployment
 
-## 📋 Prerequisites
+## 📋 Prerequisites 
 
 - Windows Server/10 with 16GB RAM
 - Python 3.8+
